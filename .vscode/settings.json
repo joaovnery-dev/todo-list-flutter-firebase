@@ -1,0 +1,10 @@
+{
+  "dart.env": {
+    "CHROME_EXECUTABLE": "/home/jota/.local/bin/brave-for-flutter"
+  },
+  "dart.flutterRunAdditionalArgs": [
+    "-d",
+    "chrome"
+  ],
+  "dart.flutterSdkPath": "/home/jota/flutter"
+}
